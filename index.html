@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Consulta de CPF</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="login-box" id="loginScreen">
+
+        <h1>Cadastro de Usuário</h1>
+
+        <form id="formLogin">
+
+            <input type="text" placeholder="Nome completo" required>
+
+            <input type="email" placeholder="E-mail" required>
+
+            <input type="password" placeholder="Senha" required>
+
+            <button type="submit">Entrar</button>
+
+        </form>
+
+    </div>
+
+    <div class="painel hidden" id="painelSistema">
+
+        <div class="sidebar">
+
+            <h2>Painel</h2>
+
+            <button id="btnConsulta">Consultar CEP</button>
+
+            <button id="btnClientes">Clientes</button>
+
+            <button id="btnSair">Sair</button>
+
+        </div>
+
+        <div class="content">
+
+            <div id="consulta" class="tela">
+
+                <h1>Consulta de CPF</h1>
+
+                <form id="formConsulta" class="formulario">
+
+                    <input
+                        type="text"
+                        id="nomeCliente"
+                        placeholder="Nome"
+                        required
+                    >
+
+                    <input
+                         type="text"
+                         id="cpfCliente"
+                         placeholder="CPF"
+                         required
+                    >
+                    <input
+                        type="text"
+                        id="cep"
+                        placeholder="Digite o CEP"
+                        required
+                    >
+
+                    <button type="submit">
+                        Consultar
+                    </button>
+
+                </form>
+
+                <div id="erro"></div>
+
+                <div class="resultado">
+
+                    <div class="linha">
+                        <span>Logradouro:</span>
+                        <p id="logradouro"></p>
+                    </div>
+
+                    <div class="linha">
+                        <span>Bairro:</span>
+                        <p id="bairro"></p>
+                    </div>
+
+                    <div class="linha">
+                        <span>Cidade:</span>
+                        <p id="cidade"></p>
+                    </div>
+
+                    <div class="linha">
+                        <span>Estado:</span>
+                        <p id="estado"></p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div id="clientes" class="tela hidden">
+
+                <h1>Clientes Consultados</h1>
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Nome</th>
+                            <th>CPF</th>
+                            <th>CEP</th>
+                            <th>Cidade</th>
+                            <th>Data</th>
+                            <th>Ações</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="listaClientes"></tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
